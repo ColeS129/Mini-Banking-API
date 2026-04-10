@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/ColeS129/Mini-Banking-API/issues"
   },
-  "homepage": "https://github.com/ColeS129/Mini-Banking-API#readme"
+  "homepage": "https://github.com/ColeS129/Mini-Banking-API#readme",
+  "dependencies": {
+    "graphql": "^16.13.2"
+  }
 }
