@@ -1,6 +1,6 @@
-import { buildSchema } from "graphql";
+const { buildSchema } = require("graphql");
 
-const schema = buildSchema(`
+module.exports = buildSchema(`
     # A transaction has an id, a small descirption for what it was for, and the amount transferred
     type Transaction {
         id: ID!

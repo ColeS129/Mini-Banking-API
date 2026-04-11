@@ -1,3 +1,5 @@
+const bankAccounts = require("./data");
+
 const root = {
     // Resolver for fetching all bank accounts
     bankAccounts: () => bankAccounts,
@@ -14,3 +16,5 @@ const root = {
         return account.transactions;
     }
 };
+
+module.exports = root;
